@@ -1,0 +1,17 @@
+/*
+Theme Name: J K Trading Co.
+Theme URI: https://jktradingco.example.com
+Author: J K Trading Co.
+Author URI: https://jktradingco.example.com
+Description: Modern, fast-loading, mobile-responsive, and locally SEO-optimized WordPress theme built for J K Trading Co. (JK Trading Company), scrap buyers and traders in Sarhaul, Sector 18, Gurugram (Gurgaon), Haryana. Features dedicated pages for all 7 scrap categories, filterable gallery with lightbox, quote/pickup form, LocalBusiness & FAQPage schema, and full WordPress Customizer support.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: jk-trading-co
+Tags: business, industrial, local-seo, custom-logo, custom-menu, featured-images, responsive-layout, translation-ready
+*/
+
+/* Core styles are loaded from assets/css/style.css via wp_enqueue_style(). */
